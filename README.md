@@ -1,6 +1,6 @@
 # Nextbook – læringsvideoer laget av AI, og kvalitetssikring med RAG
 
-Nextbook var en digital læringsplattform for videregående skole. I 2025–2026 bygde jeg en innholdspipeline som lager kurs automatisk ut fra læreplanen og offentlige kilder. Dette repoet viser to deler av den:
+Nextbook var en digital læringsplattform for videregående skole. I 2025–2026 utviklet jeg en innholdspipeline som lager kurs automatisk ut fra læreplanen og offentlige kilder. Dette repoet viser to deler av den:
 
 1. **Fra læreplan til ferdig læringsvideo med én kommando** (oktober 2025)
 2. **RAG og kvalitetssikring:** modellen skriver ut fra riktig kildetekst, og innholdet sjekkes mot kompetansemålene (november 2025–mars 2026)
@@ -94,6 +94,10 @@ Videogenereringen ble tatt ut av hovedpipelinen i november 2025, og produktet gi
 ## Om koden
 
 - Skrevet av meg, med AI-assistanse i Cursor. Videopipelinen er fra 2.–12. oktober 2025. Sjekken mot kompetansemålene er fra 29. november 2025, og RAG-modulen er fra 24. mars 2026.
+- Videopipelinen er tredje generasjon:
+  - Juli 2025: min første prototype i TypeScript, med norsk tale og lysbilder gjort om til video.
+  - August 2025: en stegbasert versjon i Python, i hovedsak skrevet av en medutvikler.
+  - Oktober 2025: versjon 2.0, som er koden her. Den har samme arkitektur og stegrekkefølge som versjonen fra august, men er skrevet på nytt som en pakke med CLI, orchestrator, kursoppsett og pedagogiske profiler. Datamodellen for lysbilder og markdown-eksporten i `slide_generator.py` er hentet fra august-versjonen.
 - Hentet fra et privat repo og ryddet for publisering. Hele historikken er ikke med. Endringer fra originalen:
   - API-klienter opprettes først når de trengs, slik at lagrede steg kan kjøres uten nøkler.
   - Ubrukte generatorer og kommandoer er fjernet.
