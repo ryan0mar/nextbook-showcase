@@ -1,0 +1,14 @@
+# Course Configuration for Matematikk 1P
+# Bruker matematikk-standarder med overstyringer
+
+course_code: "MAT08-01"
+course_name: "Matematikk 1P"
+
+# Bruker kontekst-fil (obligatorisk)
+course_context: "config/course_contexts/MAT08-01_context.md"
+
+# Overstyrer standard output directory
+output_dir: "output/MAT08-01"
+
+# Riktig NDLA subject ID for Matematikk 1P (ikke standarder)
+ndla_subject_id: "urn:subject:1:a3c1b65a-c41f-4879-b650-32a13fe1801b"

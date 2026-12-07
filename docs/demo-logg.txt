@@ -1,0 +1,68 @@
+# Kjørt 7. desember 2026 uten API-nøkler: nextbook-video generate --course MAT08-01 --steps 5-10 --skip-context-check
+# Steg 5–8 hopper over lagrede resultater fra 12. oktober 2025. Steg 9–10 kjøres på nytt med originalkoden.
+
+
+🚀 Generating course: MAT08-01
+
+Loaded user config: config/course_configs/MAT08-01.yaml
+Loaded mathematics standards
+Final config: 15 parameters
+Output directory: output/MAT08-01
+
+Starting pipeline for MAT08-01
+Running steps: [5, 6, 7, 8, 9, 10]
+
+
+Step 5: Generating course structure
+✓ Course structure already exists, skipping
+
+Step 6: Generating slides
+✓ Generated: 0, Skipped: 1
+
+Step 7: Generating pedagogical visuals
+Generating visuals for: Tall og algebra → Likninger
+  No visuals needed for this submodule
+✓ Generated visuals for 0 submodules, Skipped: 1
+
+Step 8: Generating audio
+No TTS key set – only cached audio can be used
+Generating audio for: Likninger
+Generating audio for 14 slides...
+  Generating audio... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ Audio files saved to output/MAT08-01/modules/Tall og algebra/Likninger/slide_audio
+✓ Audio generation complete
+
+Step 9: Generating screenshots
+Generating screenshots for: Likninger
+Generating screenshots for 14 slides...
+  Generating screenshots... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ Screenshots saved to output/MAT08-01/modules/Tall og algebra/Likninger/slide_screenshots
+✓ Screenshot generation complete
+
+Step 10: Generating videos
+Generating video for: Likninger
+Creating video from 14 slides...
+Processing slide 1/14...
+Processing slide 2/14...
+Processing slide 3/14...
+Processing slide 4/14...
+Processing slide 5/14...
+Processing slide 6/14...
+Processing slide 7/14...
+Processing slide 8/14...
+Processing slide 9/14...
+Processing slide 10/14...
+Processing slide 11/14...
+Processing slide 12/14...
+Processing slide 13/14...
+Processing slide 14/14...
+Concatenating clips...
+Writing video to output/MAT08-01/modules/Tall og algebra/Likninger/slides.mp4...
+✓ Video saved to output/MAT08-01/modules/Tall og algebra/Likninger/slides.mp4
+Duration: 300.1 seconds (5.0 minutes)
+✓ Video generation complete
+
+✅ Pipeline completed successfully!
+
+✅ Course MAT08-01 generated successfully!
+

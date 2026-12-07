@@ -1,0 +1,66 @@
+# Standardkonfigurasjon for matematikkfag
+# Arves av alle matematikk-kurs med mindre de overstyrer spesifikke parametere
+
+mathematics_defaults:
+  # NDLA og faglig informasjon
+  # ndla_subject_id må angis per kurs i course config (ikke her i defaults!)
+  pedagogical_profile: "matematikk_profil"  # Kun filnavn (uten .md), path legges til automatisk
+
+  # Innholdsinnstillinger
+  slides_per_submodule: "12-15"
+
+  # Stemmeinnstillinger
+  voice:
+    provider: "elevenlabs"
+    voice_id: "4kCDY3HJwvO7Zp3con83"  # Sebastian (Norwegian)
+    model: "eleven_turbo_v2_5"
+
+  # Automatisk output directory generering
+  output_dir_template: "output/{course_code}"
+
+  # Kontekst-generering (automatisk hvis ikke spesifisert)
+  auto_generate_context: false
+
+  # Standard kontekst-maler for forskjellige matematikkfag
+  context_templates:
+    matematikk_vg1_r: "mathematics_vg1_realfag"
+    matematikk_vg1_s: "mathematics_vg1_samfunnsfag"
+    matematikk_1t: "mathematics_1t"
+    matematikk_1p: "mathematics_1p"
+    matematikk_2p: "mathematics_2p"
+
+  # Standard eksamensår for kontekst-generering
+  default_exam_years:
+    - "H22"
+    - "V23"
+    - "H23"
+    - "V24"
+    - "H24"
+
+  # Vanlige tema-frekvenser (kan overstyras per kurs)
+  common_topics:
+    prosent: 6
+    funksjoner: 5
+    geometri: 4
+    tall: 6
+    algebra: 4
+    økonomi: 3
+    måling: 3
+    statistikk: 2
+
+  # Pedagogiske tilpasninger
+  pedagogical_adjustments:
+    difficulty_level: "medium"  # easy, medium, hard
+    focus_areas:
+      - "practical_application"
+      - "step_by_step_explanation"
+      - "common_mistakes"
+    include_exam_preparation: true
+
+  # Kvalitetskontroll
+  quality_checks:
+    min_slides_per_submodule: 8
+    max_slides_per_submodule: 20
+    min_video_length_minutes: 10
+    max_video_length_minutes: 18
+    require_kompetansemal: true

@@ -1,0 +1,131 @@
+{
+  "slides": [
+    {
+      "title": "Velkommen til Likninger",
+      "bullets": [
+        "Kurs: Matematikk 1P",
+        "Modul: Tall og algebra",
+        "Dagens tema: Likninger"
+      ],
+      "audio_transcript": "Velkommen til dagens leksjon om likninger i Matematikk 1P. I denne modulen, Tall og algebra, skal vi fokusere på hvordan likninger fungerer og hvorfor de er viktige. Likninger er ikke bare en del av matematikken, men også en del av hverdagen vår. De hjelper oss å løse problemer i både samfunnsliv og arbeidsliv. La oss dykke inn i dette spennende temaet."
+    },
+    {
+      "title": "Kompetansemål",
+      "bullets": [
+        "Identifisere variable størrelser",
+        "Tolke og bruke formler",
+        "Anvendelser i samfunn og arbeidsliv"
+      ],
+      "audio_transcript": "I dag skal vi dekke flere viktige kompetansemål. Først skal vi identifisere variable størrelser i ulike situasjoner. Deretter skal vi lære å tolke og bruke formler, spesielt de som er relevante for samfunnsliv og arbeidsliv. Til slutt skal vi se på konkrete anvendelser av disse konseptene i virkelige situasjoner."
+    },
+    {
+      "title": "Forhåndskunnskap",
+      "bullets": [
+        "Grunnleggende algebra",
+        "Enkle matematiske operasjoner",
+        "Forståelse av variable"
+      ],
+      "audio_transcript": "Før vi starter, er det viktig å ha en grunnleggende forståelse av algebra og enkle matematiske operasjoner. Kunnskap om hva variable er, vil også være nyttig. Dette vil hjelpe oss å bygge videre på dagens tema om likninger."
+    },
+    {
+      "title": "Hva er en likning?",
+      "bullets": [
+        "En likning er en matematisk setning",
+        "Inneholder variable og konstanter",
+        "Løses ved å finne verdien av variabelen"
+      ],
+      "audio_transcript": "La oss begynne med å definere hva en likning er. En likning er en matematisk setning som sier at to uttrykk er like. Den inneholder ofte variable og konstanter, og målet er å finne verdien av variabelen som gjør likningen sann. Dette er grunnlaget for mye av matematikken vi bruker i hverdagen."
+    },
+    {
+      "title": "Hvorfor fungerer likninger?",
+      "bullets": [
+        "Likninger balanserer to sider",
+        "Brukes til å modellere virkelige situasjoner",
+        "Gir presise løsninger"
+      ],
+      "audio_transcript": "Likninger fungerer fordi de balanserer to sider av en ligning. Dette gjør dem svært nyttige for å modellere virkelige situasjoner, som for eksempel å beregne kostnader eller tid. Likninger gir oss presise løsninger og er et kraftig verktøy i både matematikk og anvendelser i arbeidslivet."
+    },
+    {
+      "title": "Eksempel 1 - Grunnleggende Likning",
+      "bullets": [
+        "Problem: x + 5 = 12",
+        "Finn verdien av x"
+      ],
+      "audio_transcript": "La oss se på et enkelt eksempel. Vi har likningen x + 5 = 12. Målet er å finne verdien av x som gjør denne likningen sann. Dette er et grunnleggende eksempel på hvordan vi kan bruke likninger til å finne ukjente verdier."
+    },
+    {
+      "title": "Løsning - Eksempel 1",
+      "bullets": [
+        "Trekk 5 fra begge sider",
+        "x = 12 - 5",
+        "x = 7"
+      ],
+      "audio_transcript": "For å løse denne likningen, trekker vi 5 fra begge sider. Dette gir oss x = 12 - 5, som betyr at x er lik 7. Dette viser hvordan vi kan bruke enkle operasjoner for å løse likninger."
+    },
+    {
+      "title": "Eksempel 2 - Middels Nivå",
+      "bullets": [
+        "Problem: 3x - 4 = 11",
+        "Finn verdien av x"
+      ],
+      "audio_transcript": "Nå skal vi se på et litt mer komplekst eksempel. Vi har likningen 3x - 4 = 11. Her må vi finne verdien av x, men vi har flere trinn å gå gjennom for å komme til løsningen."
+    },
+    {
+      "title": "Løsning - Eksempel 2",
+      "bullets": [
+        "Legg til 4 på begge sider",
+        "3x = 15",
+        "Del begge sider på 3",
+        "x = 5"
+      ],
+      "audio_transcript": "Først legger vi til 4 på begge sider av likningen, noe som gir oss 3x = 15. Deretter deler vi begge sider på 3 for å isolere x, og vi finner at x er lik 5. Dette eksempelet viser hvordan vi kan håndtere litt mer komplekse likninger."
+    },
+    {
+      "title": "Eksempel 3 - Praktisk Anvendelse",
+      "bullets": [
+        "Problem: 5x + 2 = 3x + 10",
+        "Bruk i arbeidsliv: Beregne kostnader"
+      ],
+      "audio_transcript": "La oss se på et praktisk eksempel fra arbeidslivet. Anta at vi har likningen 5x + 2 = 3x + 10. Denne typen likning kan brukes til å beregne kostnader, for eksempel når vi sammenligner to forskjellige tilbud."
+    },
+    {
+      "title": "Løsning - Praktisk Anvendelse",
+      "bullets": [
+        "Trekk 3x fra begge sider",
+        "2x + 2 = 10",
+        "Trekk 2 fra begge sider",
+        "2x = 8",
+        "Del begge sider på 2",
+        "x = 4"
+      ],
+      "audio_transcript": "Vi starter med å trekke 3x fra begge sider, som gir oss 2x + 2 = 10. Deretter trekker vi 2 fra begge sider, slik at vi har 2x = 8. Til slutt deler vi begge sider på 2, og finner at x er lik 4. Dette viser hvordan likninger kan brukes praktisk i arbeidslivet."
+    },
+    {
+      "title": "Vanlige Feil og Tips",
+      "bullets": [
+        "Glem å balansere likningen",
+        "Feil i regneoperasjoner",
+        "Overser variable"
+      ],
+      "audio_transcript": "La oss se på noen vanlige feil. En vanlig feil er å glemme å balansere likningen, noe som kan føre til feil svar. Feil i regneoperasjoner er også vanlig, så det er viktig å være nøyaktig. Husk også å ikke overse variable i likningen."
+    },
+    {
+      "title": "Oppsummering",
+      "bullets": [
+        "Likninger balanserer to sider",
+        "Brukes i samfunn og arbeidsliv",
+        "Viktige for å finne ukjente verdier"
+      ],
+      "audio_transcript": "I dag har vi lært at likninger balanserer to sider og er viktige verktøy i både samfunnsliv og arbeidsliv. De hjelper oss å finne ukjente verdier og gir presise løsninger på mange problemer."
+    },
+    {
+      "title": "Neste Steg",
+      "bullets": [
+        "Øv på flere likninger",
+        "Utforsk anvendelser i arbeidslivet",
+        "Forbered deg på neste tema"
+      ],
+      "audio_transcript": "Neste steg er å øve på flere likninger og utforske hvordan de brukes i arbeidslivet. Dette vil forberede deg på neste tema i matematikk, hvor vi vil bygge videre på det vi har lært i dag."
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slides": [
+    {
+      "title": "Velkommen til Likninger",
+      "bullets": [
+        "Kurs: Matematikk 1P",
+        "Modul: Tall og algebra",
+        "Hva vi skal lære i dag"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Kompetansemål",
+      "bullets": [
+        "Løse enkle likninger med én ukjent",
+        "Bruke likninger i hverdagen"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Forhåndskunnskap",
+      "bullets": [
+        "Forståelse av grunnleggende algebra",
+        "Kunnskap om aritmetiske operasjoner"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Hva er en likning?",
+      "bullets": [
+        "En likning er en matematisk setning",
+        "Inneholder en likhetsoperator (=)",
+        "Har ukjente verdier som vi skal finne"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Hvorfor fungerer likninger?",
+      "bullets": [
+        "Likninger modellerer virkelige situasjoner",
+        "Løsning av likninger finner ukjente verdier"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Eksempel 1 - Grunnleggende",
+      "bullets": [
+        "Problem: 2x + 3 = 7",
+        "Hva skal vi finne: Verdien av x"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Løsning på Eksempel 1",
+      "bullets": [
+        "Steg 1: Trekk fra 3 på begge sider",
+        "Steg 2: Del begge sider med 2",
+        "Løsning: x = 2"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Eksempel 2 - Middels Nivå",
+      "bullets": [
+        "Problem: 3(x - 2) = 12",
+        "Finn verdien av x"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Løsning på Eksempel 2",
+      "bullets": [
+        "Steg 1: Del med 3 på begge sider",
+        "Steg 2: Legg til 2 på begge sider",
+        "Løsning: x = 6"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Eksempel 3 - Praktisk Anvendelse",
+      "bullets": [
+        "Problem: Spar 1000 kr på 5 måneder",
+        "Finn månedlig sparing"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Løsning av Eksempel 3",
+      "bullets": [
+        "Sett opp likningen: 5x = 1000",
+        "Del begge sider med 5",
+        "Løsning: x = 200"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Vanlige Feil og Tips",
+      "bullets": [
+        "Glemmer å utføre samme operasjon på begge sider",
+        "Ikke isolerer den ukjente korrekt"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Oppsummering",
+      "bullets": [
+        "Likninger løser praktiske problemer",
+        "Viktig å følge steg-for-steg-metoden"
+      ],
+      "audio_transcript": ""
+    },
+    {
+      "title": "Neste Steg",
+      "bullets": [
+        "Praktiske øvelser med likninger",
+        "Forberedelse til neste tema: Funksjoner"
+      ],
+      "audio_transcript": ""
+    }
+  ]
+}

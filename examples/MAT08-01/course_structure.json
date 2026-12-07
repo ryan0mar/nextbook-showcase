@@ -1,0 +1,52 @@
+{
+  "course_code": "MAT08-01",
+  "course_name": "Matematikk 1P",
+  "modules": [
+    {
+      "name": "Tall og algebra",
+      "submodules": [
+        {
+          "name": "Likninger",
+          "articles": [
+            {
+              "id": 7996,
+              "title": "Likningssett"
+            },
+            {
+              "id": 22560,
+              "title": "Formelregning"
+            },
+            {
+              "id": 40954,
+              "title": "Bokstavregning"
+            },
+            {
+              "id": 31395,
+              "title": "Grafisk løsning av likninger"
+            },
+            {
+              "id": 22590,
+              "title": "Likningssett"
+            },
+            {
+              "id": 7992,
+              "title": "Bokstavregning"
+            },
+            {
+              "id": 7395,
+              "title": "Formelregning"
+            },
+            {
+              "id": 22559,
+              "title": "Likninger"
+            },
+            {
+              "id": 7394,
+              "title": "Likninger. Likninger løst ved regning"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
