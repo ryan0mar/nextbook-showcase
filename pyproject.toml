@@ -4,6 +4,8 @@ version = "1.0.0"
 description = "Nextbook: AI-generated lesson videos and RAG-based quality checks (2025–2026)"
 authors = [{ name = "Ryan Omar" }]
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "typer>=0.15.0",

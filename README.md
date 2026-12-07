@@ -105,4 +105,8 @@ Videogenereringen ble tatt ut av hovedpipelinen i november 2025, og produktet gi
   - RAG-modulen har fått en lokal reserve for embeddings og en funksjon som returnerer treff med likhetstall.
 - Lysbildeteksten for «Likninger» i `examples/` er gjenskapt fra HTML-filene som ble lagret 12. oktober 2025, fordi `slides.json` senere ble overskrevet. Manuset fra oktober finnes bare som lyd.
 - Ikke med: lærebokstoff, eksamensoppgaver, NDLA-artikler, nøkler og interne data.
-- Lisens: ikke valgt ennå.
+- Lysbildene og kursstrukturen i `examples/` ble generert med fagartikler fra [NDLA](https://ndla.no) som grunnlag. Kompetansemålene er hentet fra Utdanningsdirektoratets læreplan for Matematikk 1P.
+
+## Lisens
+
+Koden er lisensiert under [MIT](LICENSE). Eksempelfilene i `examples/` og `docs/` (lysbilder, lyd og video) er generert av pipelinen og følger med for å vise hvordan den fungerte. De omfattes ikke av MIT-lisensen.
