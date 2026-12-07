@@ -9,11 +9,11 @@ Begge demoene kjører uten API-nøkler, på lagrede resultater fra den gang.
 
 ## Slik så det ut
 
-| | |
-|---|---|
-| ![Lysbilde 3](docs/bilder/likninger_3.png) | ![Lysbilde 7](docs/bilder/likninger_7.png) |
+[![Forhåndsvisning av videoen «Likninger»: alle 14 lysbildene](docs/bilder/likninger_forhandsvisning.gif)](docs/original/likninger_2025-10-12.mp4)
 
-[**Se en hel video (5 min, MP4)**](docs/original/likninger_2025-10-12.mp4). «Likninger» i Matematikk 1P, generert 12. oktober 2025, uten at noen har redigert den. Lysbildetekst og manus er skrevet av modellen. Stemmen er en norsk stemme fra ElevenLabs.
+*Forhåndsvisning uten lyd, 1,6 sekunder per lysbilde. Klikk for hele videoen.*
+
+[**▶ Se hele videoen med lyd (5 min, MP4)**](docs/original/likninger_2025-10-12.mp4). «Likninger» i Matematikk 1P, generert 12. oktober 2025, uten at noen har redigert den. Lysbildetekst og manus er skrevet av modellen. Stemmen er en norsk stemme fra ElevenLabs.
 
 Samme ettermiddag laget pipelinen 14 slike videoer for Matematikk 1P, til sammen 59 minutter. Videofilene er tidsstemplet mellom 15:17 og 16:19.
 
